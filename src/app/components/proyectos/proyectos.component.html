@@ -3,14 +3,14 @@
   <ng-container *ngIf="datos$ | async as datos">
     <div class="project-grid">
       <article *ngFor="let p of datos.proyectos" [class.featured]="p.featured">
-        <img *ngIf="p.image" [src]="p.image" [alt]="'Home page of ' + p.name" width="1200" height="675" loading="lazy">
+        <img *ngIf="p.image" [src]="p.image" [alt]="p.imageAlt || 'Home page of ' + p.name" width="1200" height="675" loading="lazy">
         <div class="project-head">
           <h3>{{ p.name }}</h3>
           <span>{{ p.year }}</span>
         </div>
         <p *ngIf="p.description">{{ p.description }}</p>
         <p class="stack">{{ p.stack.join(', ') }}</p>
-        <p class="links">
+        <p class="links" *ngIf="p.link || p.code">
           <a *ngIf="p.link" [href]="p.link" target="_blank" rel="noopener" [attr.aria-label]="'Visit ' + p.name">Visit site</a>
           <a *ngIf="p.code" [href]="p.code" target="_blank" rel="noopener" [attr.aria-label]="'Source code of ' + p.name">Source code</a>
         </p>

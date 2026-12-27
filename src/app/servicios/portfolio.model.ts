@@ -4,6 +4,7 @@ export interface Proyecto {
   description?: string;
   stack: string[];
   image?: string;
+  imageAlt?: string;
   link?: string;
   code?: string;
   featured?: boolean;

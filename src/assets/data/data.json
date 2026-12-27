@@ -21,32 +21,59 @@
       "featured": true
     },
     {
+      "name": "Vegetable Recognition Agent",
+      "year": "2026",
+      "description": "Python agent that listens for the name of a vegetable and finds it among a set of photos. I wrote its KNN, K-means and PCA algorithms from scratch with NumPy.",
+      "stack": ["Python", "NumPy", "OpenCV", "librosa"],
+      "image": "assets/data/images/projects/vegetable-agent.webp",
+      "imageAlt": "Four charts showing how the agent groups photos of potatoes, carrots, corn and eggplants",
+      "code": "https://github.com/LiliaG-hiramatsu/inteligencia-artificial1",
+      "featured": true
+    },
+    {
+      "name": "Cinema Tickets",
+      "year": "2025",
+      "description": "Choose a cinema, film and showtime, then buy a ticket.",
+      "stack": ["Java", "Spring Boot", "JPA", "MySQL"],
+      "image": "assets/data/images/projects/cinema.webp",
+      "code": "https://github.com/LiliaG-hiramatsu/proyecto-cine"
+    },
+    {
+      "name": "Online Store",
+      "year": "2025",
+      "description": "Product search, categories, cart and checkout.",
+      "stack": ["React", "Tailwind CSS", "Node", "Express"],
+      "image": "assets/data/images/projects/online-store.webp",
+      "code": "https://github.com/LiliaG-hiramatsu/e-commerce-client"
+    },
+    {
+      "name": "Time Tracking",
+      "year": "2026",
+      "description": "Records staff arrivals and departures, with an admin panel and data export.",
+      "stack": ["Python", "Django", "PostgreSQL"],
+      "image": "assets/data/images/projects/time-tracking.webp"
+    },
+    {
+      "name": "Live Chat",
+      "year": "2025",
+      "description": "Real-time messages between everyone connected.",
+      "stack": ["React", "Node", "Express", "Socket.IO"],
+      "image": "assets/data/images/projects/live-chat.webp"
+    },
+    {
+      "name": "QR Generator",
+      "year": "2025",
+      "description": "Turns a link into a QR code ready to download.",
+      "stack": ["Python", "Flask", "Bootstrap"],
+      "image": "assets/data/images/projects/qr-generator.webp",
+      "code": "https://github.com/LiliaG-hiramatsu/qr-generator"
+    },
+    {
       "name": "My Tinerary",
       "year": "2023",
       "stack": ["React", "Tailwind CSS", "Node", "Express", "MongoDB"],
       "image": "assets/data/images/projects/mytinerary.webp",
       "link": "https://mytinerary-pi.vercel.app/"
-    },
-    {
-      "name": "Amazing Events",
-      "year": "2023",
-      "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
-      "image": "assets/data/images/projects/amazing.webp",
-      "link": "https://amazingevents.netlify.app/"
-    },
-    {
-      "name": "E-commerce",
-      "year": "2022",
-      "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
-      "image": "assets/data/images/projects/commerce.webp",
-      "link": "https://lahuertamendoza.netlify.app/"
-    },
-    {
-      "name": "Rick and Morty",
-      "year": "2022",
-      "stack": ["React"],
-      "image": "assets/data/images/projects/rickandmorty.webp",
-      "link": "https://rickandmortyhome.netlify.app/"
     }
   ],
   "experiencia": [
