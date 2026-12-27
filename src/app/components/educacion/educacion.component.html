@@ -1,24 +1,35 @@
-<div class="secciones">
-    <h1 class="title" id="educacion">EDUCATION</h1>
-    <div class="header-bar"></div>
-    <div class="education" *ngFor="let educacion of educacionList">
-        <h3>{{ educacion.career }}</h3>
-        <h6>{{ educacion.school }}</h6>
-        <p>{{ educacion.start }}</p>
-        <p>{{ educacion.description }}</p>
+<section class="band education" id="educacion">
+  <h2>Education</h2>
+  <ng-container *ngIf="datos$ | async as datos">
+    <div class="degrees">
+      <article *ngFor="let e of datos.educacion">
+        <p class="status">{{ e.status }}</p>
+        <h3>{{ e.career }}</h3>
+        <p>{{ e.school }}</p>
+        <p class="period">{{ e.period }}</p>
+      </article>
     </div>
-    <h2>COURSES</h2>
-    <div class="header-bar"></div>
-    <div class="education" *ngFor="let curso of cursosList">
-        <h3>{{ curso.title }}</h3>
-        <h6>{{ curso.school }}</h6>
-        <p>{{ curso.start }}</p>
-        <p>{{ curso.description }}</p>
+    <div class="extras">
+      <div>
+        <h3>Courses</h3>
+        <article class="course" *ngFor="let c of datos.cursos">
+          <p class="period">{{ c.start }}</p>
+          <div>
+            <h4>{{ c.title }}</h4>
+            <p>{{ c.school }}</p>
+            <p>{{ c.description }}</p>
+          </div>
+        </article>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <dl>
+          <div *ngFor="let l of datos.languages">
+            <dt>{{ l.name }}</dt>
+            <dd>{{ l.level }}</dd>
+          </div>
+        </dl>
+      </div>
     </div>
-    <h2>LANGUAGES</h2>
-    <div class="header-bar"></div>
-    <div class="education" *ngFor="let language of languagesList">
-        <h3>{{ language.title }}</h3>
-        <p>{{ language.date }}</p>
-    </div>
-</div>
+  </ng-container>
+</section>

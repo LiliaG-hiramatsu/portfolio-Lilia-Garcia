@@ -1,17 +1,19 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
-import { Observable } from 'rxjs';
+import { Observable, shareReplay } from 'rxjs';
+import { Portfolio } from './portfolio.model';
 
 @Injectable({
   providedIn: 'root'
 })
 export class PortfolioService {
 
-  //url:string="";
-  constructor(private http:HttpClient) { }
+  // Una sola petición compartida por todos los componentes
+  private datos$ = this.http.get<Portfolio>('assets/data/data.json').pipe(shareReplay(1));
 
-  obtenerDatos():Observable<any>{
-    return this.http.get('../../assets/data/data.json');
-   //return this.http.get(this.url + "persona");
+  constructor(private http: HttpClient) { }
+
+  obtenerDatos(): Observable<Portfolio> {
+    return this.datos$;
   }
 }

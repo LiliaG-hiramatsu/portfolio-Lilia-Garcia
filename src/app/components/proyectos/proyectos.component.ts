@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { PortfolioService } from 'src/app/servicios/portfolio.service';
 
 @Component({
@@ -6,17 +6,9 @@ import { PortfolioService } from 'src/app/servicios/portfolio.service';
   templateUrl: './proyectos.component.html',
   styleUrls: ['./proyectos.component.css']
 })
-export class ProyectosComponent implements OnInit {
+export class ProyectosComponent {
 
-  projectList:any;
+  datos$ = this.datosPortfolio.obtenerDatos();
 
   constructor(private datosPortfolio: PortfolioService) { }
-
-  ngOnInit(): void {
-    this.datosPortfolio.obtenerDatos().subscribe(data => {
-      //console.log(data);
-      this.projectList=data.proyectos;
-    });
-  }
-
 }

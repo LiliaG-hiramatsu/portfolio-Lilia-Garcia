@@ -1,9 +1,9 @@
-<section class="secciones">
-    <h1 class="title" id="skills">Skills</h1>
-    <div class="header-bar"></div>
-    <div class="skills">
-      <ul *ngFor="let skill of skillList">
-        <li>{{ skill.skill }}</li>
-    </ul>
+<section class="band skills" id="skills">
+  <h2>Skills</h2>
+  <dl *ngIf="datos$ | async as datos">
+    <div *ngFor="let g of datos.skills">
+      <dt>{{ g.group }} <small *ngIf="g.note">({{ g.note }})</small></dt>
+      <dd><span *ngFor="let s of g.items">{{ s }}</span></dd>
     </div>
+  </dl>
 </section>

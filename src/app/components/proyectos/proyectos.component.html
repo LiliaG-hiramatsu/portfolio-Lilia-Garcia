@@ -1,16 +1,20 @@
-<section class="secciones">
-    <h1 class="title" id="proyectos">PROJECTS</h1>
-    <div class="header-bar"></div>
-    <div class="gallery">
-        <div class="card" *ngFor="let project of projectList">
-            <img [src]="project.image" 
-                class="image-project"
-                alt="web page image">
-            <div class="card-body card-project">
-                <h5 class="card-title">{{ project.name }}</h5>
-                <p class="card-text">{{ project.year }}</p>
-                <a [href]="project.link" target="_blank" class="site">SITE</a>
-            </div>
+<section class="band projects" id="proyectos">
+  <h2>Projects</h2>
+  <ng-container *ngIf="datos$ | async as datos">
+    <div class="project-grid">
+      <article *ngFor="let p of datos.proyectos" [class.featured]="p.featured">
+        <img *ngIf="p.image" [src]="p.image" [alt]="'Home page of ' + p.name" width="1200" height="675" loading="lazy">
+        <div class="project-head">
+          <h3>{{ p.name }}</h3>
+          <span>{{ p.year }}</span>
         </div>
+        <p *ngIf="p.description">{{ p.description }}</p>
+        <p class="stack">{{ p.stack.join(', ') }}</p>
+        <p class="links">
+          <a *ngIf="p.link" [href]="p.link" target="_blank" rel="noopener" [attr.aria-label]="'Visit ' + p.name">Visit site</a>
+          <a *ngIf="p.code" [href]="p.code" target="_blank" rel="noopener" [attr.aria-label]="'Source code of ' + p.name">Source code</a>
+        </p>
+      </article>
     </div>
+  </ng-container>
 </section>

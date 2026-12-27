@@ -1,7 +1,57 @@
-<section>
-    <div class="portada" id="home">
-        <h1>Lilia García Hiramatsu</h1>
-        <h2>Full Stack Developer</h2>
-        <a href="#about">View my work <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-</section>
+<header class="hero" id="home">
+  <div class="hero-text">
+    <h1>Lilia García Hiramatsu</h1>
+    <p class="role">Software developer and mechatronics engineering student</p>
+    <p>University Technician in Software Development. I'm motivated by working in collaborative teams and learning constantly, combining software development with a solid engineering foundation.</p>
+    <p class="actions">
+      <a class="button" href="#proyectos">See my projects</a>
+      <a href="assets/data/Lilia_Garcia_Hiramatsu_CV_EN.pdf" download>Download CV</a>
+      <a href="https://github.com/LiliaG-hiramatsu" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/liliaghiramatsu" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+
+  <svg #escena class="arm" viewBox="0 0 640 600" role="img" aria-label="Robotic arm that follows the pointer">
+    <!-- Arcos de guía -->
+    <path class="reach" d="M-90 440A390 390 0 0 1 690 440" />
+    <path class="reach" d="M110 440A190 190 0 0 1 490 440" />
+
+    <g #objetivo class="target">
+      <circle r="17" />
+      <path d="M-27 0H-9M9 0H27M0-27V-9M0 9V27" />
+    </g>
+
+    <!-- Base -->
+    <path class="ink" d="M190 600V572Q190 556 206 556H394Q410 556 410 572V600Z" />
+    <path class="pink" d="M244 556L262 440H338L356 556Z" />
+    <path class="shade" d="M312 440H338L356 556H322Z" />
+
+    <g transform="translate(300 440)">
+      <g #brazo>
+        <path class="pink" d="M-40 0L-27-200H27L40 0Z" />
+        <path class="shade" d="M12 0L8-200H27L40 0Z" />
+        <path class="ink" d="M-14-48L-10-152H10L14-48Z" />
+        <g transform="translate(0 -200)">
+          <g #antebrazo>
+            <path class="white" d="M-27 0L-17-170H17L27 0Z" />
+            <path class="shade" d="M8 0L5-170H17L27 0Z" />
+            <path class="cable" d="M-20-10C-50-60-46-120-14-160" />
+            <g transform="translate(0 -170)">
+              <g>
+                <path class="ink" d="M-13 0V-24H-28V-32L-20-58H-12L-16-34H16L12-58H20L28-32V-24H13V0Z" />
+              </g>
+              <circle class="ink" r="20" /><circle class="pink" r="8" />
+            </g>
+          </g>
+          <circle class="ink" r="36" /><circle class="white" r="15" />
+        </g>
+      </g>
+      <circle class="ink" r="50" /><circle class="white" r="22" /><circle class="ink" r="7" />
+    </g>
+
+    <g class="readout">
+      <text x="366" y="478">Shoulder <tspan #lecturaHombro>0°</tspan></text>
+      <text x="366" y="510">Elbow <tspan #lecturaCodo>0°</tspan></text>
+    </g>
+  </svg>
+</header>

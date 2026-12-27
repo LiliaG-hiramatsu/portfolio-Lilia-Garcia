@@ -1,169 +1,135 @@
 {
-  "proyectos":[{
-      "image": "../../assets/data/images/amazing.png",
-      "name": "Amazing Events",
-      "year": 2023,
-      "description": "HTML5 - CSS3 - Bootstrap - JavaScript",
-      "link": "https://amazingevents.netlify.app/"
+  "proyectos": [
+    {
+      "name": "Asociación Nikkei Mendoza",
+      "year": "2024 – 2026",
+      "description": "Website for Mendoza's Japanese community association, with its events, activities and contact details.",
+      "stack": ["React", "Vite", "Tailwind CSS"],
+      "image": "assets/data/images/projects/nikkei.webp",
+      "link": "https://nikkeimendoza.vercel.app",
+      "code": "https://github.com/LiliaG-hiramatsu/nikkeimendoza",
+      "featured": true
     },
     {
-      "image": "../../assets/data/images/mytinerary.PNG",
+      "name": "EncuestApp",
+      "year": "2025 – 2026",
+      "description": "Web app to create surveys, share them with a link and see the results. It began as a university team project, deployed to Kubernetes with a CI/CD pipeline; I later completed the app and published it.",
+      "stack": ["React", "Tailwind CSS", "Express", "MongoDB", "Docker", "Kubernetes"],
+      "image": "assets/data/images/projects/encuestapp.webp",
+      "link": "https://encuestapp-zbxj.onrender.com",
+      "code": "https://github.com/LiliaG-hiramatsu/encuestapp",
+      "featured": true
+    },
+    {
       "name": "My Tinerary",
-      "year": 2023,
-      "description": "React - Tailwind CSS - Node.js - Express.js - Mongo",
+      "year": "2023",
+      "stack": ["React", "Tailwind CSS", "Node", "Express", "MongoDB"],
+      "image": "assets/data/images/projects/mytinerary.webp",
       "link": "https://mytinerary-pi.vercel.app/"
     },
     {
-      "image": "../../assets/data/images/commerce.png",
+      "name": "Amazing Events",
+      "year": "2023",
+      "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
+      "image": "assets/data/images/projects/amazing.webp",
+      "link": "https://amazingevents.netlify.app/"
+    },
+    {
       "name": "E-commerce",
-      "year": 2022,
-      "description": "HTML5 - CSS3 - Bootstrap - JavaScript",
+      "year": "2022",
+      "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
+      "image": "assets/data/images/projects/commerce.webp",
       "link": "https://lahuertamendoza.netlify.app/"
     },
     {
-      "image": "../../assets/data/images/rickandmorty.png",
       "name": "Rick and Morty",
-      "year": 2022,
-      "description": "React",
+      "year": "2022",
+      "stack": ["React"],
+      "image": "assets/data/images/projects/rickandmorty.webp",
       "link": "https://rickandmortyhome.netlify.app/"
-    }],
-  "skills":[{
-      "skill": "HTML5"
+    }
+  ],
+  "experiencia": [
+    {
+      "role": "Software Development Intern",
+      "place": "Information Systems and Processes Department, National University of Cuyo (UNCuyo)",
+      "period": "Aug 2025 – Present",
+      "current": true,
+      "tasks": [
+        "Full-stack development of university management systems using Django, PostgreSQL and Materialize CSS",
+        "Collaborative work using version control and an internal project manager"
+      ]
     },
     {
-      "skill": "CSS3"
+      "role": "Intern, Safety, Health and Environment Area",
+      "place": "DETI I, Faculty of Engineering, UNCuyo",
+      "period": "Nov 2024 – Mar 2026",
+      "tasks": ["Operational controls", "Virtual Classroom", "Site surveys", "AutoCAD"]
     },
     {
-      "skill": "JavaScript"
-    },
+      "role": "Help Desk",
+      "place": "Idus Software",
+      "period": "Feb 2024 – Apr 2024",
+      "tasks": ["WordPress development", "Technical support"]
+    }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "C", "C++", "Java", "JavaScript", "HTML", "CSS"] },
+    { "group": "Frameworks and libraries", "items": ["React", "Node", "Express", "Spring Boot", "Django", "Angular", "Tailwind CSS", "Bootstrap"] },
+    { "group": "Databases", "items": ["MySQL", "PostgreSQL", "MongoDB", "Neo4j"] },
+    { "group": "Infrastructure", "note": "basic level", "items": ["Docker", "Kubernetes", "AWS", "Google Cloud", "Firebase", "GitHub Actions", "Apache"] },
+    { "group": "Engineering software", "items": ["MATLAB", "Simulink", "SolidWorks", "AutoCAD", "Excel"] },
+    { "group": "Systems and version control", "items": ["Linux", "Windows", "Git", "GitHub"] }
+  ],
+  "educacion": [
     {
-      "skill": "Java"
-    },
-    {
-      "skill": "Python"
-    },
-    {
-      "skill": "C/C++"
-    },
-    {
-      "skill": "Angular"
-    },
-    {
-      "skill": "React"
-    },
-    {
-      "skill": "Node.js"
-    },
-    {
-      "skill": "Express.js"
-    },
-    {
-      "skill": "Spring Boot"
-    },
-    {
-      "skill": "Docker"
-    },
-    {
-      "skill": "Apache"
-    },
-    {
-      "skill": "AWS"
-    },
-    {
-      "skill": "Git"
-    },
-    {
-      "skill": "MySQL"
-    },
-    {
-      "skill": "PostgreSQL"
-    },
-    {
-      "skill": "Mongo"
-    },
-    {
-      "skill": "Neo4j"
-    },
-    {
-      "skill": "Bootstrap"
-    },
-    {
-      "skill": "Tailwind CSS"
-    },
-    {
-      "skill": "Linux"
-    },
-    {
-      "skill": "Windows"
-    }],
-  "educacion":[
-    {
-      "career": "Software Development",
-      "school": "Instituto Tecnológico Universitario - Universidad Nacional de Cuyo",
-      "start": "2023",
-      "description": "In progress."
+      "career": "University Technician in Software Development",
+      "school": "Instituto Tecnológico Universitario, National University of Cuyo (UNCuyo)",
+      "period": "May 2023 – Sep 2026",
+      "status": "Graduated"
     },
     {
       "career": "Mechatronics Engineering",
-      "school": "Facultad de Ingeniería - Universidad Nacional de Cuyo",
-      "start": "2014",
-      "description": "In progress."
-    }],
-  "cursos":[{
-      "title": "Full Stack Development - MERN",
+      "school": "Faculty of Engineering, National University of Cuyo (UNCuyo)",
+      "period": "Mar 2014 – Present",
+      "status": "In progress"
+    }
+  ],
+  "cursos": [
+    {
+      "title": "Full Stack Development, MERN",
       "school": "Mindhub LA",
-      "start": "07-2023",
-      "description": "Bootcamp of 180 hours of training. React - Tailwind CSS - Node.js - Express.js - Mongo - Git & Github - Scrum"
+      "start": "Jul 2023",
+      "description": "180-hour bootcamp: React, Tailwind CSS, Node, Express, MongoDB, Git and Scrum."
     },
     {
       "title": "Frontend Development",
       "school": "Mindhub LA",
-      "start": "01-2023",
-      "description": "Bootcamp of 180 hours of training. HTML5 - CSS3 - Responsive design - JavaScript - Vue - Git & Github - Scrum"
+      "start": "Jan 2023",
+      "description": "180-hour bootcamp: HTML, CSS, responsive design, JavaScript, Vue, Git and Scrum."
     },
     {
-      "title": "Full Stack Development - Python",
-      "school": "Codo a codo - Agencia de aprendizaje a lo largo de la vida",
-      "start": "08-2022",
-      "description": "Course I learned HTML5 - CSS3 - responsive design - JavaScript - Python - Django - Git & Github"
+      "title": "Full Stack Development, Python",
+      "school": "Codo a Codo, Agencia de Aprendizaje a lo Largo de la Vida",
+      "start": "Aug 2022",
+      "description": "HTML, CSS, responsive design, JavaScript, Python, Django and Git."
     },
     {
-      "title": "Full Stack Development - Java",
-      "school": "Argentina programa",
-      "start": "10-2021",
-      "description": "Course I learned HTML5 - CSS3 - responsive design - JavaScript - Java - Typescript - Angular - Spring - Springboot - Git & Github - mySQL - Scrum"
+      "title": "Full Stack Development, Java",
+      "school": "Argentina Programa",
+      "start": "Oct 2021",
+      "description": "HTML, CSS, JavaScript, TypeScript, Angular, Java, Spring Boot, MySQL, Git and Scrum."
     },
     {
       "title": "Introduction to GNU/Linux",
-      "school": "Facultad de Ingeniería - Universidad Nacional de Cuyo",
-      "start": "09-2018",
-      "description": "Linux operating system basics, installation, use of the terminal and commands."
-    }],
-  "languages": [{
-      "title": "English B1",
-      "date": "2023"
-      
-    },
-    {
-      "title": "Japanese A1",
-      "school": "Japanese school of Asociación Nikkei Mendoza",
-      "date": "2022"
-    }],
-    "experiencia":[
-      {
-        "rubro": "ASSA | DETI I | Facultad de Ingeniería",
-        "tareas": "Controles operativos, relevamientos, armado de cursos en el Aula Virtual, confección de planos con AutoCAD y desarrollo de sistemas",
-        "periodo": "November 2024 - Present"
-      },
-      {
-        "rubro": "CICUNC | Secretaría de Transformación Digital | Dirección de Sistemas de Información y Procesos",
-        "tareas": "Desarrollo de aplicaciones web utilizando Django y PostgreSQL. Trabajo colaborativo en equipos multidisciplinarios usando control de versiones",
-        "periodo": "August 2025 - Present"
-      },
-      {
-        "rubro": "Idus Software | Software Development",
-        "tareas": "Help Desk, Technical Support, Problem Solving, Development and Maintenance of Virtual Stores with Wordpress/Woocommerce.",
-        "periodo": "February 2024 - April 2024"
-      }
-    ]
+      "school": "Faculty of Engineering, UNCuyo",
+      "start": "Sep 2018",
+      "description": "Operating system basics, installation, terminal and commands."
+    }
+  ],
+  "languages": [
+    { "name": "Spanish", "level": "Native" },
+    { "name": "English", "level": "B1" },
+    { "name": "Japanese", "level": "A1" }
+  ]
 }

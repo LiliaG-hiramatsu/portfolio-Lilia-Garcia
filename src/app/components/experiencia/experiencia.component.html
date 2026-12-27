@@ -1,9 +1,15 @@
-<div class="secciones">
-    <h1 class="title" id="experiencia">EXPERIENCE</h1>
-    <div class="header-bar"></div>
-    <div class="experiencia" *ngFor="let exp of experienciaList">
-        <h3>{{ exp.rubro }}</h3>
-        <p>{{ exp.tareas }}</p>
-        <p>{{ exp.periodo }}</p>
-    </div>
-</div>
+<section class="band experience" id="experiencia">
+  <h2>Experience</h2>
+  <ng-container *ngIf="datos$ | async as datos">
+    <article *ngFor="let e of datos.experiencia" [class.current]="e.current">
+      <p class="period">{{ e.period }}</p>
+      <div>
+        <h3>{{ e.role }}</h3>
+        <p class="place">{{ e.place }}</p>
+        <ul>
+          <li *ngFor="let t of e.tasks">{{ t }}</li>
+        </ul>
+      </div>
+    </article>
+  </ng-container>
+</section>
